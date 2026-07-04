@@ -24,6 +24,3 @@ Framework / Library	React.js
 Hosting / Deployment	Vercel
 Styling	Tailwind CSS
 
-IMPORTANT MESSAGE:
-To maintain code privacy, the complete project files have been intentionally excluded from this repository.
-This version includes sample code sections and core logic snippets that reflect the project’s implementation approach.
